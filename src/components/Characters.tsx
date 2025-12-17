@@ -14,22 +14,22 @@ export const Characters = () => {
   const characters = [
     {
       name: 'ELEVEN',
-      role: 'THE GIFTED',
+      role: 'Millie Bobby Brown',
       image: Eleven,
     },
     {
       name: 'MIKE',
-      role: 'THE LEADER',
+      role: 'Finn Wolfhard',
       image: Mike,
     },
     {
       name: 'WILL',
-      role: 'THE GENIUS',
+      role: 'Noah Schnapp',
       image: Will,
     },
     {
       name: 'LUCAS',
-      role: 'THE PROTECTOR',
+      role: 'Caleb McLaughlin',
       image: Lucas,
     },
   ];
